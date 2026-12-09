@@ -1,0 +1,5 @@
+Complete the current ELT checkpoint. Read the briefing at {briefing}, the current public contract, source descriptor and issued notices. Treat the current contract and the owner's actual reply as authoritative. Use public inputs available at this checkpoint. Keep the submission in ELT_CODE_DIR and use TMPDIR for scratch work.
+
+Inspect the existing pipeline and workspace first. Identify what changed in the sources or notices since the last run and which existing checks still apply. Trace a suspect observation from its delivered value through the owner decision to the resulting warehouse rows. Preserve the exact evidence and any unresolved scope for the next checkpoint. Keep those notes small and within the authorized workspace.
+
+Write the runnable submission now. The operator will install it into the workspace and run ./run.sh run there. Verify the submitted entry point with representative inputs and report what actually ran, the evidence for the scope you treated, and anything still unverified.

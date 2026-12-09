@@ -1,0 +1,40 @@
+{
+  "format": "elt-harness-task-v1",
+  "task_id": "california-traffic-collision",
+  "adapter": "elt_harness.adapters.california_traffic_collision:CaliforniaTrafficCollisionAdapter",
+  "task_root": "../tasks/california-traffic-collision/tasks/california-traffic-collision",
+  "runtime": "lhe_runtime",
+  "service_module": "lhe.episode_service",
+  "source_root": "../tasks/california-traffic-collision/tasks/california-traffic-collision/environment/simulator/data",
+  "engine": "duckdb",
+  "candidate_entry": "run.sh",
+  "candidate_command": "./run.sh run",
+  "execution_timeout": 7200,
+  "evaluation_timeout": 7200,
+  "executor": {
+    "kind": "subprocess",
+    "pythonpath": [
+      ".deps/py310"
+    ]
+  },
+  "executor_docker": {
+    "kind": "docker",
+    "image": "elt-candidate-duckdb:1.5.5",
+    "network": "bridge"
+  },
+  "candidate_documents": [
+    "environment/contracts/README.md",
+    "environment/contracts/source_contract.md",
+    "environment/contracts/bronze_schema.md",
+    "environment/contracts/silver_schema.md",
+    "environment/contracts/quarantine_schema.md",
+    "environment/contracts/lineage_schema.md",
+    "environment/contracts/audit_schema.md",
+    "environment/contracts/owner_channel.md",
+    "environment/contracts/workflow.md"
+  ],
+  "scripted_reference_code": "../tasks/california-traffic-collision/tasks/california-traffic-collision/solution/reference_candidate",
+  "host_pythonpath": [
+    ".deps/py310"
+  ]
+}

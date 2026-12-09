@@ -1,0 +1,6 @@
+# Harness and agents, Python 3.10 or later. The versions are those of the experiments.
+duckdb==1.5.5
+PyYAML==6.0.2
+jsonschema==4.23.0
+tomli==2.2.1; python_version < "3.11"
+openai-codex==0.171.0

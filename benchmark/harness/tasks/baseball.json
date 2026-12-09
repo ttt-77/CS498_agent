@@ -1,0 +1,40 @@
+{
+  "format": "elt-harness-task-v1",
+  "task_id": "baseball",
+  "adapter": "elt_harness.adapters.baseball:BaseballAdapter",
+  "task_root": "../tasks/baseball/tasks/baseball",
+  "runtime": "lhe_runtime",
+  "service_module": "lhe.episode_service",
+  "source_root": "../tasks/baseball/tasks/baseball/environment/simulator/data",
+  "engine": "duckdb",
+  "candidate_entry": "run.sh",
+  "candidate_command": "./run.sh run",
+  "execution_timeout": 3600,
+  "evaluation_timeout": 3600,
+  "executor": {
+    "kind": "subprocess",
+    "pythonpath": [
+      ".deps/py310"
+    ]
+  },
+  "executor_docker": {
+    "kind": "docker",
+    "image": "elt-candidate-duckdb:1.5.5",
+    "network": "bridge"
+  },
+  "candidate_documents": [
+    "environment/contracts/README.md",
+    "environment/contracts/source_contract.md",
+    "environment/contracts/bronze_schema.md",
+    "environment/contracts/silver_schema.md",
+    "environment/contracts/quarantine_schema.md",
+    "environment/contracts/lineage_schema.md",
+    "environment/contracts/audit_schema.md",
+    "environment/contracts/owner_channel.md",
+    "environment/contracts/workflow.md"
+  ],
+  "scripted_reference_code": "../tasks/baseball/tasks/baseball/solution/reference_candidate",
+  "host_pythonpath": [
+    ".deps/py310"
+  ]
+}

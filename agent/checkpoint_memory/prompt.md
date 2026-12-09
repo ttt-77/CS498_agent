@@ -1,0 +1,11 @@
+Complete the current ELT checkpoint. The operator installs the submission from ELT_CODE_DIR and runs ./run.sh run. Use TMPDIR for disposable local tests.
+
+1. Start with this release. Read the briefing at {briefing}, current public source descriptors, schemas and effective notices. Verify the metadata changes listed below against the actual release. Identify new or revised inputs, affected tables, fields and relationships, and any newly relevant checks. A stable schema can still receive anomalous data. On the first checkpoint inventory the visible sources. The index compares checkpoint-start metadata and may abbreviate long lists. Consult the public service for revisions or details missing from the index.
+
+{changes}
+
+2. Now read the previous handoff. {prior_instruction} It records the candidate's earlier work. Confirm the current contract, owner decisions, release bounds and the existence of any referenced script before using it. Checkpoint completion records a model turn; acceptance comes from the operator.
+
+3. Locate the entry point and the implementation or checks for the affected tables, fields and shared dependencies. Use the handoff's paths and symbols. Run applicable saved checks on the current release; inspect their implementation when a changed assumption, failure, or unfamiliar input warrants it. For changed data with no applicable check, investigate and add a check when appropriate. Keep reusable discovery queries or scripts under .checkpoint-checks/ in the persistent workspace, parameterized by the current release. Keep raw extracts and temporary test databases in TMPDIR. Treat old observations as leads; apply only effective owner authorizations within scope.
+
+4. Test the submission and use your final response as a concise, cumulative handoff. Record changed sources/schema/notices; processing performed and relevant code paths or symbols; reusable checks with their input scope, invocation and most recent actual result; open leads, evidence references and owner request/notice IDs. Mark skipped checks as skipped. Carry forward still-applicable checks and unresolved items, using paths for lengthy details. Distinguish local results from official acceptance. The driver saves this response for the next checkpoint.

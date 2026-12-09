@@ -1,0 +1,6 @@
+{
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "executor": "docker",
+  "baseline_driver_sha256": "1755492c67b168b4324c19ef57607be941d307eb169ad7112f8ad49afa274ef4"
+}

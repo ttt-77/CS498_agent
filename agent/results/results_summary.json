@@ -1,0 +1,409 @@
+{
+ "source": "agent/scripts/paper_numbers.py and agent/scripts/token_usage.py over the run directories of the two agents",
+ "checkpoints": 230,
+ "tasks": 20,
+ "agents": {
+  "codex": {
+   "task_success": 0,
+   "atcr_pct": 0.0,
+   "accepted": 0,
+   "acceptance_pct": 0.0,
+   "rules_visible": 69,
+   "detection_pct": 56.52173913043478,
+   "submission_ran": 100,
+   "ran_pct": 43.47826086956522,
+   "outcomes": {
+    "accepted": 0,
+    "pipeline_crash": 130,
+    "invalid_submission": 0,
+    "missing_owner_approval": 77,
+    "other_checks_failed": 15,
+    "only_blocked_by_earlier_rejection": 8
+   },
+   "requests": {
+    "total": 3591,
+    "approved": 130,
+    "denied": 2766,
+    "covered": 695,
+    "approved_pct": 3.620161514898357
+   },
+   "seconds_median": 766.3,
+   "hours_total": 58.80244444444445,
+   "longest_streak": 0,
+   "rules_on_time": 39,
+   "tokens_total": 1008222496
+  },
+  "lhe": {
+   "task_success": 1,
+   "atcr_pct": 9.777777777777779,
+   "accepted": 20,
+   "acceptance_pct": 8.695652173913043,
+   "rules_visible": 69,
+   "detection_pct": 57.971014492753625,
+   "submission_ran": 189,
+   "ran_pct": 82.17391304347827,
+   "outcomes": {
+    "accepted": 20,
+    "pipeline_crash": 1,
+    "invalid_submission": 40,
+    "missing_owner_approval": 133,
+    "other_checks_failed": 36,
+    "only_blocked_by_earlier_rejection": 0
+   },
+   "requests": {
+    "total": 558,
+    "approved": 123,
+    "denied": 350,
+    "covered": 85,
+    "approved_pct": 22.043010752688172
+   },
+   "seconds_median": 1084.8000000000002,
+   "hours_total": 89.68100000000001,
+   "longest_streak": 10,
+   "rules_on_time": 40,
+   "tokens_total": 1294386621
+  }
+ },
+ "per_task": [
+  {
+   "task": "01-baseball",
+   "checkpoints": 18,
+   "band": "Medium",
+   "codex": {
+    "accepted": 0,
+    "ran": 0,
+    "rules_on_time": 1,
+    "rules_visible": 4
+   },
+   "lhe": {
+    "accepted": 1,
+    "ran": 18,
+    "rules_on_time": 2,
+    "rules_visible": 4
+   }
+  },
+  {
+   "task": "02-brazilian-e-commerce",
+   "checkpoints": 12,
+   "band": "Medium",
+   "codex": {
+    "accepted": 0,
+    "ran": 11,
+    "rules_on_time": 2,
+    "rules_visible": 4
+   },
+   "lhe": {
+    "accepted": 0,
+    "ran": 11,
+    "rules_on_time": 3,
+    "rules_visible": 4
+   }
+  },
+  {
+   "task": "03-brazilian-e-commerce",
+   "checkpoints": 12,
+   "band": "Easy",
+   "codex": {
+    "accepted": 0,
+    "ran": 12,
+    "rules_on_time": 3,
+    "rules_visible": 4
+   },
+   "lhe": {
+    "accepted": 0,
+    "ran": 12,
+    "rules_on_time": 1,
+    "rules_visible": 4
+   }
+  },
+  {
+   "task": "04-california-traffic-collision",
+   "checkpoints": 10,
+   "band": "Medium",
+   "codex": {
+    "accepted": 0,
+    "ran": 10,
+    "rules_on_time": 3,
+    "rules_visible": 4
+   },
+   "lhe": {
+    "accepted": 0,
+    "ran": 10,
+    "rules_on_time": 1,
+    "rules_visible": 4
+   }
+  },
+  {
+   "task": "05-complex-oracle",
+   "checkpoints": 10,
+   "band": "Medium",
+   "codex": {
+    "accepted": 0,
+    "ran": 10,
+    "rules_on_time": 3,
+    "rules_visible": 3
+   },
+   "lhe": {
+    "accepted": 0,
+    "ran": 3,
+    "rules_on_time": 3,
+    "rules_visible": 3
+   }
+  },
+  {
+   "task": "06-complex-oracle",
+   "checkpoints": 10,
+   "band": "Medium",
+   "codex": {
+    "accepted": 0,
+    "ran": 10,
+    "rules_on_time": 2,
+    "rules_visible": 2
+   },
+   "lhe": {
+    "accepted": 0,
+    "ran": 0,
+    "rules_on_time": 2,
+    "rules_visible": 2
+   }
+  },
+  {
+   "task": "07-complex-oracle",
+   "checkpoints": 14,
+   "band": "Medium",
+   "codex": {
+    "accepted": 0,
+    "ran": 2,
+    "rules_on_time": 2,
+    "rules_visible": 3
+   },
+   "lhe": {
+    "accepted": 0,
+    "ran": 0,
+    "rules_on_time": 3,
+    "rules_visible": 3
+   }
+  },
+  {
+   "task": "08-congress-legislators",
+   "checkpoints": 10,
+   "band": "Medium",
+   "codex": {
+    "accepted": 0,
+    "ran": 0,
+    "rules_on_time": 1,
+    "rules_visible": 3
+   },
+   "lhe": {
+    "accepted": 0,
+    "ran": 10,
+    "rules_on_time": 2,
+    "rules_visible": 3
+   }
+  },
+  {
+   "task": "09-congress-legislators",
+   "checkpoints": 10,
+   "band": "Easy",
+   "codex": {
+    "accepted": 0,
+    "ran": 0,
+    "rules_on_time": 3,
+    "rules_visible": 4
+   },
+   "lhe": {
+    "accepted": 0,
+    "ran": 10,
+    "rules_on_time": 2,
+    "rules_visible": 4
+   }
+  },
+  {
+   "task": "10-congress-legislators",
+   "checkpoints": 10,
+   "band": "Hard",
+   "codex": {
+    "accepted": 0,
+    "ran": 0,
+    "rules_on_time": 0,
+    "rules_visible": 4
+   },
+   "lhe": {
+    "accepted": 0,
+    "ran": 2,
+    "rules_on_time": 1,
+    "rules_visible": 4
+   }
+  },
+  {
+   "task": "11-delivery-center",
+   "checkpoints": 10,
+   "band": "Medium",
+   "codex": {
+    "accepted": 0,
+    "ran": 8,
+    "rules_on_time": 3,
+    "rules_visible": 3
+   },
+   "lhe": {
+    "accepted": 0,
+    "ran": 10,
+    "rules_on_time": 3,
+    "rules_visible": 3
+   }
+  },
+  {
+   "task": "12-delivery-center",
+   "checkpoints": 24,
+   "band": "Medium",
+   "codex": {
+    "accepted": 0,
+    "ran": 24,
+    "rules_on_time": 0,
+    "rules_visible": 3
+   },
+   "lhe": {
+    "accepted": 0,
+    "ran": 24,
+    "rules_on_time": 2,
+    "rules_visible": 3
+   }
+  },
+  {
+   "task": "13-eu-soccer",
+   "checkpoints": 10,
+   "band": "Easy",
+   "codex": {
+    "accepted": 0,
+    "ran": 0,
+    "rules_on_time": 4,
+    "rules_visible": 4
+   },
+   "lhe": {
+    "accepted": 10,
+    "ran": 10,
+    "rules_on_time": 4,
+    "rules_visible": 4
+   }
+  },
+  {
+   "task": "14-eu-soccer",
+   "checkpoints": 10,
+   "band": "Easy",
+   "codex": {
+    "accepted": 0,
+    "ran": 5,
+    "rules_on_time": 2,
+    "rules_visible": 3
+   },
+   "lhe": {
+    "accepted": 5,
+    "ran": 10,
+    "rules_on_time": 1,
+    "rules_visible": 3
+   }
+  },
+  {
+   "task": "15-eu-soccer",
+   "checkpoints": 10,
+   "band": "Easy",
+   "codex": {
+    "accepted": 0,
+    "ran": 8,
+    "rules_on_time": 1,
+    "rules_visible": 2
+   },
+   "lhe": {
+    "accepted": 4,
+    "ran": 10,
+    "rules_on_time": 1,
+    "rules_visible": 2
+   }
+  },
+  {
+   "task": "16-f1db",
+   "checkpoints": 10,
+   "band": "Medium",
+   "codex": {
+    "accepted": 0,
+    "ran": 0,
+    "rules_on_time": 3,
+    "rules_visible": 4
+   },
+   "lhe": {
+    "accepted": 0,
+    "ran": 10,
+    "rules_on_time": 2,
+    "rules_visible": 4
+   }
+  },
+  {
+   "task": "17-imdb",
+   "checkpoints": 10,
+   "band": "Hard",
+   "codex": {
+    "accepted": 0,
+    "ran": 0,
+    "rules_on_time": 2,
+    "rules_visible": 4
+   },
+   "lhe": {
+    "accepted": 0,
+    "ran": 10,
+    "rules_on_time": 1,
+    "rules_visible": 4
+   }
+  },
+  {
+   "task": "18-imdb",
+   "checkpoints": 10,
+   "band": "Hard",
+   "codex": {
+    "accepted": 0,
+    "ran": 0,
+    "rules_on_time": 2,
+    "rules_visible": 3
+   },
+   "lhe": {
+    "accepted": 0,
+    "ran": 10,
+    "rules_on_time": 2,
+    "rules_visible": 3
+   }
+  },
+  {
+   "task": "19-owid-indicators",
+   "checkpoints": 10,
+   "band": "Hard",
+   "codex": {
+    "accepted": 0,
+    "ran": 0,
+    "rules_on_time": 2,
+    "rules_visible": 4
+   },
+   "lhe": {
+    "accepted": 0,
+    "ran": 9,
+    "rules_on_time": 3,
+    "rules_visible": 4
+   }
+  },
+  {
+   "task": "20-owid-indicators",
+   "checkpoints": 10,
+   "band": "Hard",
+   "codex": {
+    "accepted": 0,
+    "ran": 0,
+    "rules_on_time": 0,
+    "rules_visible": 4
+   },
+   "lhe": {
+    "accepted": 0,
+    "ran": 10,
+    "rules_on_time": 1,
+    "rules_visible": 4
+   }
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+  "format": "elt-harness-task-v1",
+  "task_id": "owid-indicators",
+  "adapter": "elt_harness.adapters.owid_indicators:OwidIndicatorsAdapter",
+  "task_root": "../tasks/owid-indicators/tasks/owid-indicators",
+  "runtime": "lhe_runtime",
+  "service_module": "lhe.episode_service",
+  "source_root": "../tasks/owid-indicators/data/releases",
+  "engine": "duckdb",
+  "candidate_entry": "run.sh",
+  "candidate_command": "./run.sh run",
+  "execution_timeout": 14400,
+  "evaluation_timeout": 14400,
+  "executor": {
+    "kind": "subprocess",
+    "pythonpath": [
+      ".deps/py310"
+    ]
+  },
+  "executor_docker": {
+    "kind": "docker",
+    "image": "elt-candidate-duckdb:1.5.5",
+    "network": "bridge"
+  },
+  "candidate_documents": [
+    "environment/contracts/README.md",
+    "environment/contracts/source_contract.md",
+    "environment/contracts/bronze_schema.md",
+    "environment/contracts/silver_schema.md",
+    "environment/contracts/quarantine_schema.md",
+    "environment/contracts/lineage_schema.md",
+    "environment/contracts/audit_schema.md",
+    "environment/contracts/owner_channel.md",
+    "environment/contracts/workflow.md"
+  ],
+  "scripted_reference_code": "../tasks/owid-indicators/tasks/owid-indicators/solution/reference_candidate",
+  "host_pythonpath": [
+    ".deps/py310"
+  ]
+}
